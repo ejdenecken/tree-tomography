@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use treetomo, please cite the paper below."
+title: "treetomo: numerical benchmark for acoustic tree tomography"
+version: 1.0.0
+date-released: 2026-12-28
+authors:
+  - family-names: Denecken
+    given-names: Esteban
+preferred-citation:
+  type: article
+  title: "When do acoustic first arrivals see a tree defect? A numerical benchmark of geometry, anisotropy and ray bending"
+  authors:
+    - family-names: Denecken
+      given-names: Esteban
+  year: 2026
+  notes: "Draft; journal, volume and DOI to add."

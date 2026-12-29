@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "treetomo"
+version = "1.0.0"
+description = "Numerical benchmark for acoustic tomography of tree cross-sections: synthetic trunks, first-arrival and straight-ray travel times, straight- and bent-ray inversion, and defect scoring."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Esteban Denecken C." }]
+keywords = ["acoustic tomography", "tree", "wood", "first arrivals", "ray bending", "nondestructive testing"]
+dependencies = ["numpy>=2.0", "scipy>=1.11", "pandas>=2.0", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

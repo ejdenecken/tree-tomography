@@ -1,0 +1,5 @@
+case,inclusion_minus_cavity_us,first_arrival_delay_pct,straight_ray_delay_pct,slowest_cell_first_arrival,slowest_cell_straight_ray
+circle central,0.0,4.979,37.28,0.848,0.39
+circle peripheral,0.0,4.576,42.7,0.854,0.369
+ellipse central,0.0,5.903,47.241,0.728,0.424
+ellipse peripheral,0.0,5.953,52.808,0.719,0.386

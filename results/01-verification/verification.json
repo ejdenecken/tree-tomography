@@ -1,0 +1,47 @@
+[
+ {
+  "check": "equal-area-circle",
+  "relative_error": 0.0,
+  "passed": true
+ },
+ {
+  "check": "equal-area-ellipse",
+  "relative_error": 0.0,
+  "passed": true
+ },
+ {
+  "check": "equal-area-lobed",
+  "relative_error": 0.0,
+  "passed": true
+ },
+ {
+  "check": "healthy-graph-61",
+  "relative_error": 0.027265522281482824,
+  "passed": true
+ },
+ {
+  "check": "healthy-graph-101",
+  "relative_error": 0.027486020614063023,
+  "passed": true
+ },
+ {
+  "check": "cavity-detour-81",
+  "relative_error": 0.03255600182063101,
+  "passed": true
+ },
+ {
+  "check": "cavity-detour-121",
+  "relative_error": 0.02634488189006512,
+  "passed": true
+ },
+ {
+  "check": "constant-inverse",
+  "relative_error": 2.5584698803982064e-07,
+  "passed": true
+ },
+ {
+  "check": "healthy-and-missed-defect-scoring",
+  "relative_error": 0.0,
+  "passed": true
+ }
+]
